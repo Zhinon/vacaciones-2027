@@ -49,3 +49,7 @@ Publicado y comprobado en producción: versión `6dfd9cf9-a63e-48bf-9d7a-933e7e2
 - Sintaxis y seis pruebas de integración pasan. Prueba nueva conserva propuestas originales, participantes, votos, favoritos, comentarios, sugerencias y perfiles cifrados; valida fechas, moneda, total para cinco y voto reversible en nueva oferta.
 - Navegador local y público: cotizaciones nuevas visibles; selector Anteriores muestra precios históricos con votos, favoritos y comentario; Cómo vamos conserva nombres y votos históricos; Investigación muestra informe actualizado.
 - Producción: migración aplicada y Worker publicado, versión `3635cc71-20db-45de-8ccc-301af012b51f`. Verificación remota posterior compara filas completas: 17 propuestas previas, cinco participantes, 14 votos, un favorito, un comentario y cero sugerencias idénticos a la copia inicial. Total 33 propuestas. Sesión Cloudflare vigente, no requirió renovación.
+
+## Argentina predeterminada · 17/12/2026
+
+Nacionalidad y país de residencia vienen completados con Argentina en la primera carga, al cambiar de participante y al volver a abrir una ficha sin esos valores. Se conservan los valores guardados que ya existan. Validación del servidor aplica el mismo valor predeterminado al guardar. Sintaxis y seis pruebas pasan; prueba de fichas comprueba ambos valores omitidos. Publicado como `34bcca41-c07a-476b-81e6-e448b36b7a41`. Sin migración ni modificaciones directas a datos o votos.

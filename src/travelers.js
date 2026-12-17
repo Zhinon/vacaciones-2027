@@ -50,8 +50,8 @@ export function validateTraveler(input,ApiError){
  if(!input||typeof input!=='object'||Array.isArray(input))throw new ApiError(400,'Completá tus datos.');
  const out={};const required=['firstNames','lastNames','birthDate','nationality','residenceCountry','email','phone'];
  const fields={firstNames:100,lastNames:100,birthDate:10,sex:1,nationality:80,residenceCountry:80,email:180,phone:35,idNumber:35,idIssuer:80,idExpiry:10,passportNumber:35,passportIssuer:80,passportExpiry:10};
- for(const [name,max] of Object.entries(fields)){const value=input[name]??(name==='nationality'?'Argentina':'');if(typeof value!=='string'||value.trim().length>max)throw new ApiError(400,'Revisá la longitud de los campos.');out[name]=value.trim();}
- if(!out.nationality)out.nationality='Argentina';
+ for(const [name,max] of Object.entries(fields)){const value=input[name]??(['nationality','residenceCountry'].includes(name)?'Argentina':'');if(typeof value!=='string'||value.trim().length>max)throw new ApiError(400,'Revisá la longitud de los campos.');out[name]=value.trim();}
+ for(const name of ['nationality','residenceCountry'])if(!out[name])out[name]='Argentina';
  out.idIssuer=out.idNumber?(out.idIssuer||'Argentina'):'';
  out.passportIssuer=out.passportNumber?(out.passportIssuer||'Argentina'):'';
  if(required.some(name=>!out[name]))throw new ApiError(400,'Completá los campos obligatorios.');
