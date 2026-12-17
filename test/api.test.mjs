@@ -132,3 +132,32 @@ test('private traveler profiles require browser credentials and stay encrypted o
   assert.equal((await request('travelers/self','GET',undefined,headers(tokenB))).status,200);
   assert.equal((await request('travelers/self','GET',undefined,headers(rotate.data.token))).status,404);
 });
+
+test('December quotes are additive: all existing proposals and shared opinions stay byte-for-byte unchanged',async()=>{
+  const db=await mf.getD1Database('DB');
+  const before=(await request('state?include=flights')).data;
+  const privateBefore=(await db.prepare('SELECT * FROM travelers ORDER BY participant_id').all()).results;
+  await db.exec(await readFile(new URL('../migrations/0006_december_quotes.sql',import.meta.url),'utf8'));
+  const after=(await request('state?include=flights')).data;
+  for(const field of ['participants','votes','favorites','comments','suggestions'])assert.deepEqual(after[field],before[field],field+' changed');
+  assert.deepEqual(after.proposals.filter(p=>before.proposals.some(old=>old.id===p.id)),before.proposals);
+  assert.deepEqual((await db.prepare('SELECT * FROM travelers ORDER BY participant_id').all()).results,privateBefore);
+  const fresh=after.proposals.filter(p=>p.id.startsWith('dic17-'));
+  assert.equal(fresh.length,16);
+  assert.equal(new Set(after.proposals.map(p=>p.id)).size,after.proposals.length);
+  for(const p of fresh){
+    assert.equal(p.checkedAt,'2026-12-17');
+    if(p.groupTotal)assert.ok(Math.abs(p.groupTotal/5-p.price)<(p.currency==='ARS'?1.01:0.02));
+    if(p.type==='flight'){
+      assert.match(p.departureDate,/^2027-04-(0[1-9]|1[0-5])$/);
+      assert.ok(p.tripDays<=14);
+      assert.ok(p.arrivalDate>=p.returnDate);
+    }
+  }
+  assert.equal(fresh.find(p=>p.id==='dic17-maceio-nossa').groupTotal,2937.43);
+  assert.equal(fresh.find(p=>p.id==='dic17-publicado-marsol').groupTotal,null);
+  const p=fresh.find(p=>p.type==='flight'),who=before.participants[0];
+  assert.equal((await request('votes','PUT',{participantId:who.id,proposalId:p.id,revision:p.revision,value:'yes'})).status,200);
+  assert.equal((await request('votes','PUT',{participantId:who.id,proposalId:p.id,revision:p.revision,value:null})).status,200);
+  assert.deepEqual((await request('state?include=flights')).data.votes,before.votes);
+});

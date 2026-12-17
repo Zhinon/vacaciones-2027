@@ -99,3 +99,9 @@ Secret requerido: `TRAVELER_DATA_KEY`, 32 bytes aleatorios en base64; respaldo l
 El organizador entra en Mis datos → Acceso del organizador con la clave ya configurada. Puede emitir un enlace privado para recuperar una ficha: rota la credencial anterior, no borra sus datos. El enlace lleva el secreto sólo en el fragmento, se consume al abrir y se limpia de la URL; compartirlo concede acceso a esa ficha. El titular puede borrar sus datos desde su formulario. No se envían mensajes a los amigos automáticamente.
 
 Endpoints propios: `GET /api/travelers/self`, `PUT /api/travelers`, `DELETE /api/travelers/self`, `GET /api/travelers/admin`, `POST /api/travelers/rotate`. Todas las respuestas usan no-store, autorización por credencial y control de origen para escrituras. La migración 0005 crea una tabla vacía, sin tocar votos ni propuestas.
+
+### Cotizaciones de diciembre de 2026
+
+El análisis vigente está en `public/costos-2026-12-17.md`, con las búsquedas en el JSON homónimo. La migración 0006 agrega ofertas nuevas: **no reemplazar ni reseedear la base remota**. Los IDs anteriores conservan sus votos y se consultan con “Anteriores · votos guardados”. Las votaciones nuevas pertenecen a sus propias fechas y condiciones.
+
+`python3 scripts/research/refresh-december.py` reproduce los datos observados y la migración; `python3 scripts/research/report-december.py` reproduce el informe. Estos scripts no buscan precios actuales ni escriben en D1; una futura actualización necesita nueva investigación y otra migración. No volver a aplicar SQL ya registrado.

@@ -1,0 +1,724 @@
+{
+  "checkedAt": "2026-12-17",
+  "adults": 5,
+  "flights": [
+    {
+      "origin": "BUE",
+      "destination": "REC",
+      "departureDate": "2027-04-14",
+      "returnDate": "2027-04-21",
+      "price": 709.41,
+      "groupTotal": 3547.07,
+      "currency": "USD",
+      "carrier": "JA",
+      "outbound": [
+        "04:39",
+        "09:45",
+        306,
+        "AEP-REC"
+      ],
+      "inbound": [
+        "10:55",
+        "16:40",
+        345,
+        "REC-AEP"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=BUE&dest=REC&originLabel=BUE&destLabel=REC&out=2027-04-14&adults=5&children=&cabin=Y&currency=USD&in=2027-04-21&ret=2027-04-21",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "SCL",
+      "destination": "MCZ",
+      "departureDate": "2027-04-14",
+      "returnDate": "2027-04-21",
+      "price": 732.73,
+      "groupTotal": 3663.65,
+      "currency": "USD",
+      "carrier": "JA",
+      "outbound": [
+        "04:52",
+        "11:00+1",
+        1748,
+        "SCL-AEP/EZE-MCZ"
+      ],
+      "inbound": [
+        "12:10",
+        "14:14+1",
+        1624,
+        "MCZ-EZE/AEP-SCL"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=SCL&dest=MCZ&originLabel=SCL&destLabel=MCZ&out=2027-04-14&adults=5&children=&cabin=Y&currency=USD&in=2027-04-21&ret=2027-04-21",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "BUE",
+      "destination": "NAT",
+      "departureDate": "2027-04-03",
+      "returnDate": "2027-04-13",
+      "price": 637.86,
+      "groupTotal": 3189.3,
+      "currency": "USD",
+      "carrier": "JA",
+      "outbound": [
+        "04:15",
+        "09:35",
+        320,
+        "EZE-NAT"
+      ],
+      "inbound": [
+        "10:35",
+        "16:30",
+        355,
+        "NAT-AEP"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=BUE&dest=NAT&originLabel=BUE&destLabel=NAT&out=2027-04-03&adults=5&children=&cabin=Y&currency=USD&in=2027-04-13&ret=2027-04-13",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "MDZ",
+      "destination": "NAT",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "price": 1045.32,
+      "groupTotal": 5226.61,
+      "currency": "USD",
+      "carrier": "LA",
+      "outbound": [
+        "17:30",
+        "23:55+1",
+        1825,
+        "MDZ-GRU/VCP-BSB/BSB-NAT"
+      ],
+      "inbound": [
+        "16:15",
+        "12:00+1",
+        1185,
+        "NAT-BSB/BSB-GRU/GRU-MDZ"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=MDZ&dest=NAT&originLabel=MDZ&destLabel=NAT&out=2027-04-07&adults=5&children=&cabin=Y&currency=USD&in=2027-04-17&ret=2027-04-17",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "SCL",
+      "destination": "NAT",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "price": 709.71,
+      "groupTotal": 3548.53,
+      "currency": "USD",
+      "carrier": "JA",
+      "outbound": [
+        "06:23",
+        "09:35+1",
+        1572,
+        "SCL-AEP/EZE-NAT"
+      ],
+      "inbound": [
+        "10:35",
+        "21:22",
+        707,
+        "NAT-AEP/AEP-SCL"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=SCL&dest=NAT&originLabel=SCL&destLabel=NAT&out=2027-04-07&adults=5&children=&cabin=Y&currency=USD&in=2027-04-17&ret=2027-04-17",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "BUE",
+      "destination": "MCZ",
+      "departureDate": "2027-04-14",
+      "returnDate": "2027-04-21",
+      "price": 646.75,
+      "groupTotal": 3233.75,
+      "currency": "USD",
+      "carrier": "JA",
+      "outbound": [
+        "06:05",
+        "11:00",
+        295,
+        "EZE-MCZ"
+      ],
+      "inbound": [
+        "12:10",
+        "17:34",
+        324,
+        "MCZ-EZE"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=BUE&dest=MCZ&originLabel=BUE&destLabel=MCZ&out=2027-04-14&adults=5&children=&cabin=Y&currency=USD&in=2027-04-21&ret=2027-04-21",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "MDZ",
+      "destination": "MCZ",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "price": 1127.15,
+      "groupTotal": 5635.74,
+      "currency": "USD",
+      "carrier": "LA",
+      "outbound": [
+        "17:30",
+        "23:00+1",
+        1770,
+        "MDZ-GRU/GRU-MCZ"
+      ],
+      "inbound": [
+        "03:15",
+        "19:05",
+        950,
+        "MCZ-GRU/GRU-SCL/SCL-MDZ"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=MDZ&dest=MCZ&originLabel=MDZ&destLabel=MCZ&out=2027-04-07&adults=5&children=&cabin=Y&currency=USD&in=2027-04-17&ret=2027-04-17",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "SCL",
+      "destination": "MCZ",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "price": 846.25,
+      "groupTotal": 4231.27,
+      "currency": "USD",
+      "carrier": "JA",
+      "outbound": [
+        "06:23",
+        "11:00+1",
+        1657,
+        "SCL-AEP/EZE-MCZ"
+      ],
+      "inbound": [
+        "12:10",
+        "10:22+1",
+        1392,
+        "MCZ-EZE/AEP-SCL"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=SCL&dest=MCZ&originLabel=SCL&destLabel=MCZ&out=2027-04-07&adults=5&children=&cabin=Y&currency=USD&in=2027-04-17&ret=2027-04-17",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "BUE",
+      "destination": "REC",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "price": 771.06,
+      "groupTotal": 3855.29,
+      "currency": "USD",
+      "carrier": "G3",
+      "outbound": [
+        "04:00",
+        "16:05",
+        725,
+        "AEP-GIG/GIG-REC"
+      ],
+      "inbound": [
+        "02:55",
+        "12:40",
+        585,
+        "REC-GIG/GIG-AEP"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=BUE&dest=REC&originLabel=BUE&destLabel=REC&out=2027-04-07&adults=5&children=&cabin=Y&currency=USD&in=2027-04-17&ret=2027-04-17",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "MDZ",
+      "destination": "REC",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "price": 916.35,
+      "groupTotal": 4581.75,
+      "currency": "USD",
+      "carrier": "LA",
+      "outbound": [
+        "17:30",
+        "01:40+1",
+        490,
+        "MDZ-GRU/GRU-REC"
+      ],
+      "inbound": [
+        "12:35",
+        "12:00+1",
+        1405,
+        "REC-GRU/GRU-MDZ"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=MDZ&dest=REC&originLabel=MDZ&destLabel=REC&out=2027-04-07&adults=5&children=&cabin=Y&currency=USD&in=2027-04-17&ret=2027-04-17",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "SCL",
+      "destination": "REC",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "price": 777.76,
+      "groupTotal": 3888.81,
+      "currency": "USD",
+      "carrier": "LA",
+      "outbound": [
+        "13:40",
+        "23:25",
+        525,
+        "SCL-BSB/BSB-REC"
+      ],
+      "inbound": [
+        "03:55",
+        "16:20",
+        805,
+        "REC-CGH/GRU-SCL"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=SCL&dest=REC&originLabel=SCL&destLabel=REC&out=2027-04-07&adults=5&children=&cabin=Y&currency=USD&in=2027-04-17&ret=2027-04-17",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "MDZ",
+      "destination": "FOR",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "price": 1110.1,
+      "groupTotal": 5550.49,
+      "currency": "USD",
+      "carrier": "LA",
+      "outbound": [
+        "17:30",
+        "06:45+1",
+        795,
+        "MDZ-GRU/GRU-REC/REC-FOR"
+      ],
+      "inbound": [
+        "19:50",
+        "12:00+1",
+        970,
+        "FOR-GRU/GRU-MDZ"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=MDZ&dest=FOR&originLabel=MDZ&destLabel=FOR&out=2027-04-07&adults=5&children=&cabin=Y&currency=USD&in=2027-04-17&ret=2027-04-17",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "SCL",
+      "destination": "FOR",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "price": 777.18,
+      "groupTotal": 3885.89,
+      "currency": "USD",
+      "carrier": "LA",
+      "outbound": [
+        "17:00",
+        "03:35+1",
+        575,
+        "SCL-GRU/GRU-FOR"
+      ],
+      "inbound": [
+        "20:55",
+        "13:55+1",
+        1080,
+        "FOR-GRU/GRU-SCL"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=SCL&dest=FOR&originLabel=SCL&destLabel=FOR&out=2027-04-07&adults=5&children=&cabin=Y&currency=USD&in=2027-04-17&ret=2027-04-17",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "BUE",
+      "destination": "AUA",
+      "departureDate": "2027-04-08",
+      "returnDate": "2027-04-18",
+      "price": 971.07,
+      "groupTotal": 4855.36,
+      "currency": "USD",
+      "carrier": "AV",
+      "outbound": [
+        "07:10",
+        "15:50",
+        580,
+        "EZE-BOG/BOG-AUA"
+      ],
+      "inbound": [
+        "17:20",
+        "15:40+1",
+        1280,
+        "AUA-BOG/BOG-EZE"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=BUE&dest=AUA&originLabel=BUE&destLabel=AUA&out=2027-04-08&adults=5&children=&cabin=Y&currency=USD&in=2027-04-18&ret=2027-04-18",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "MDZ",
+      "destination": "AUA",
+      "departureDate": "2027-04-08",
+      "returnDate": "2027-04-18",
+      "price": 1394.78,
+      "groupTotal": 6973.91,
+      "currency": "USD",
+      "carrier": "LA",
+      "outbound": [
+        "20:05",
+        "18:10+1",
+        1385,
+        "MDZ-SCL/SCL-LIM/LIM-AUA"
+      ],
+      "inbound": [
+        "19:15",
+        "06:20+1",
+        605,
+        "AUA-LIM/LIM-MDZ"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=MDZ&dest=AUA&originLabel=MDZ&destLabel=AUA&out=2027-04-08&adults=5&children=&cabin=Y&currency=USD&in=2027-04-18&ret=2027-04-18",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "SCL",
+      "destination": "AUA",
+      "departureDate": "2027-04-08",
+      "returnDate": "2027-04-18",
+      "price": 770.4,
+      "groupTotal": 3852.01,
+      "currency": "USD",
+      "carrier": "AV",
+      "outbound": [
+        "06:40",
+        "15:50",
+        610,
+        "SCL-BOG/BOG-AUA"
+      ],
+      "inbound": [
+        "17:20",
+        "04:45+1",
+        625,
+        "AUA-BOG/BOG-SCL"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=SCL&dest=AUA&originLabel=SCL&destLabel=AUA&out=2027-04-08&adults=5&children=&cabin=Y&currency=USD&in=2027-04-18&ret=2027-04-18",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "BUE",
+      "destination": "NAT",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "price": 637.86,
+      "groupTotal": 3189.3,
+      "currency": "USD",
+      "carrier": "JA",
+      "outbound": [
+        "04:15",
+        "09:35",
+        320,
+        "AEP-NAT"
+      ],
+      "inbound": [
+        "10:35",
+        "16:30",
+        355,
+        "NAT-AEP"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=BUE&dest=NAT&originLabel=BUE&destLabel=NAT&out=2027-04-07&adults=5&children=&cabin=Y&currency=USD&in=2027-04-17&ret=2027-04-17",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "BUE",
+      "destination": "MCZ",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "price": 757.36,
+      "groupTotal": 3786.79,
+      "currency": "USD",
+      "carrier": "JA",
+      "outbound": [
+        "06:05",
+        "11:00",
+        295,
+        "EZE-MCZ"
+      ],
+      "inbound": [
+        "12:10",
+        "17:34",
+        324,
+        "MCZ-EZE"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=BUE&dest=MCZ&originLabel=BUE&destLabel=MCZ&out=2027-04-07&adults=5&children=&cabin=Y&currency=USD&in=2027-04-17&ret=2027-04-17",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "BUE",
+      "destination": "MCZ",
+      "departureDate": "2027-04-06",
+      "returnDate": "2027-04-13",
+      "price": 733.46,
+      "groupTotal": 3667.3,
+      "currency": "USD",
+      "carrier": "JA",
+      "outbound": [
+        "06:05",
+        "11:00",
+        295,
+        "EZE-MCZ"
+      ],
+      "inbound": [
+        "12:10",
+        "17:34",
+        324,
+        "MCZ-EZE"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=BUE&dest=MCZ&originLabel=BUE&destLabel=MCZ&out=2027-04-06&adults=5&children=&cabin=Y&currency=USD&in=2027-04-13&ret=2027-04-13",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "BUE",
+      "destination": "NAT",
+      "departureDate": "2027-04-14",
+      "returnDate": "2027-04-21",
+      "price": 637.86,
+      "groupTotal": 3189.3,
+      "currency": "USD",
+      "carrier": "JA",
+      "outbound": [
+        "04:15",
+        "09:35",
+        320,
+        "AEP-NAT"
+      ],
+      "inbound": [
+        "10:35",
+        "16:30",
+        355,
+        "NAT-AEP"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=BUE&dest=NAT&originLabel=BUE&destLabel=NAT&out=2027-04-14&adults=5&children=&cabin=Y&currency=USD&in=2027-04-21&ret=2027-04-21",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "SCL",
+      "destination": "AUA",
+      "departureDate": "2027-04-14",
+      "returnDate": "2027-04-21",
+      "price": 770.4,
+      "groupTotal": 3852.01,
+      "currency": "USD",
+      "carrier": "AV",
+      "outbound": [
+        "06:40",
+        "15:50",
+        610,
+        "SCL-BOG/BOG-AUA"
+      ],
+      "inbound": [
+        "17:20",
+        "04:45+1",
+        625,
+        "AUA-BOG/BOG-SCL"
+      ],
+      "source": "https://www.ativiajes.com/vuelos/resultados?type=round_trip&origin=SCL&dest=AUA&originLabel=SCL&destLabel=AUA&out=2027-04-14&adults=5&children=&cabin=Y&currency=USD&in=2027-04-21&ret=2027-04-21",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "BUE",
+      "destination": "SSA",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "adults": 5,
+      "status": "supplier_error",
+      "source": "https://www.ativiajes.com/",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "MDZ",
+      "destination": "SSA",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "adults": 5,
+      "status": "supplier_error",
+      "source": "https://www.ativiajes.com/",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "SCL",
+      "destination": "SSA",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "adults": 5,
+      "status": "supplier_error",
+      "source": "https://www.ativiajes.com/",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "BUE",
+      "destination": "FOR",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "adults": 5,
+      "status": "supplier_error",
+      "source": "https://www.ativiajes.com/",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "MDZ",
+      "destination": "MCZ",
+      "departureDate": "2027-04-14",
+      "returnDate": "2027-04-21",
+      "adults": 5,
+      "status": "supplier_error",
+      "source": "https://www.ativiajes.com/",
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "BUE",
+      "destination": "NAT",
+      "departureDate": "2027-04-03",
+      "returnDate": "2027-04-13",
+      "price": 634071,
+      "groupTotal": 3170352,
+      "currency": "ARS",
+      "carrier": "JA",
+      "outbound": [
+        "04:15",
+        "09:35",
+        320,
+        "EZE-NAT"
+      ],
+      "inbound": [
+        "10:35",
+        "16:30",
+        355,
+        "NAT-AEP"
+      ],
+      "source": "https://www.kayak.com.ar/flights/BUE-NAT/2027-04-03/2027-04-13/5adults?sort=price_a",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "MDZ",
+      "destination": "NAT",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "price": 953018,
+      "groupTotal": 4765086,
+      "currency": "ARS",
+      "carrier": "LA/G3",
+      "outbound": [
+        "17:30",
+        "02:00+1",
+        510,
+        "MDZ-GRU/GRU-NAT"
+      ],
+      "inbound": [
+        "17:50",
+        "13:05+1",
+        1155,
+        "NAT-GRU/GRU-MDZ"
+      ],
+      "source": "https://www.kayak.com.ar/flights/MDZ-NAT/2027-04-07/2027-04-17/5adults?sort=price_a",
+      "status": "quoted",
+      "adults": 5,
+      "checkedAt": "2026-12-17"
+    },
+    {
+      "origin": "BUE",
+      "destination": "SSA",
+      "price": 765069,
+      "groupTotal": 3825342,
+      "currency": "ARS",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "adults": 5,
+      "checkedAt": "2026-12-17",
+      "status": "quoted",
+      "source": "https://www.kayak.com.ar/flights/BUE-SSA/2027-04-07/2027-04-17/5adults?sort=price_a",
+      "note": "LATAM: AEP 18:20 → SSA 01:10 (+1); SSA 07:20 → EZE 16:00. Alternativa EZE 17:00 al mismo precio."
+    },
+    {
+      "origin": "MDZ",
+      "destination": "SSA",
+      "price": 859569,
+      "groupTotal": 4297841,
+      "currency": "ARS",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "adults": 5,
+      "checkedAt": "2026-12-17",
+      "status": "quoted",
+      "source": "https://www.kayak.com.ar/flights/MDZ-SSA/2027-04-07/2027-04-17/5adults?sort=price_a",
+      "note": "LATAM/GOL: MDZ 17:30 → SSA 01:10 (+1); SSA 18:30 → MDZ 13:05 (+1)."
+    },
+    {
+      "origin": "SCL",
+      "destination": "SSA",
+      "price": 692885,
+      "groupTotal": 3464423,
+      "currency": "ARS",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "adults": 5,
+      "checkedAt": "2026-12-17",
+      "status": "quoted",
+      "source": "https://www.kayak.com.ar/flights/SCL-SSA/2027-04-07/2027-04-17/5adults?sort=price_a",
+      "note": "GOL: SCL 09:15 → SSA 01:00 (+1); SSA 05:00 → SCL 19:25."
+    },
+    {
+      "origin": "BUE",
+      "destination": "FOR",
+      "price": 837419,
+      "groupTotal": 4187091,
+      "currency": "ARS",
+      "departureDate": "2027-04-07",
+      "returnDate": "2027-04-17",
+      "adults": 5,
+      "checkedAt": "2026-12-17",
+      "status": "quoted",
+      "source": "https://www.kayak.com.ar/flights/BUE-FOR/2027-04-07/2027-04-17/5adults?sort=price_a",
+      "note": "Varias aerolíneas: AEP 15:57 → FOR 04:55 (+1); FOR 10:15 → AEP 23:30. LATAM alternativa ARS843282, total4216410."
+    },
+    {
+      "origin": "BUE",
+      "destination": "MCZ",
+      "departureDate": "2027-04-10",
+      "returnDate": "2027-04-20",
+      "price": 709947,
+      "groupTotal": 3549734,
+      "currency": "ARS",
+      "adults": 5,
+      "checkedAt": "2026-12-17",
+      "status": "quoted",
+      "source": "https://www.kayak.com.ar/flights/BUE-MCZ/2027-04-10/2027-04-20/5adults?sort=price_a",
+      "note": "LATAM ida AEP11:45 → MCZ23:00; JetSMART vuelta MCZ12:10 → EZE17:34."
+    }
+  ]
+}
