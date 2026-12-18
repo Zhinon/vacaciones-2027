@@ -198,3 +198,6 @@ El SVG de Chino se reemplazó por el archivo corregido que aportó el usuario de
 
 ## Mis datos · Operate
 Formulario privado en dos columnas de escritorio y una en móvil, con los campos habituales de la reserva. Misma tipografía y papel de las vistas de lectura, sin hero adicional. Nacionalidad Argentina precompletada y editable; país emisor implícito Argentina, sin campos visibles ni checkbox de autorización. Pasaporte opcional en un desplegable; acceso de organizador separado en un desplegable al pie. Guardado explícito, revisión de concurrencia, errores visibles, aviso de acceso ligado al navegador y confirmación antes de borrar. Los datos privados no se reutilizan en tarjetas, votos ni comentarios.
+
+## Acceso a ofertas · 18/12/2026
+Cada propuesta muestra «Ver oferta» como acción verde junto al precio, antes de votar. Abre la fuente en otra pestaña; «Condiciones» abre y enfoca la ficha correspondiente en Investigación. La acción externa también aparece dentro de esa ficha. Se conservan los enlaces de búsqueda para cinco cuando existen, sin depender de sesiones temporales de checkout.
