@@ -161,3 +161,16 @@ test('December quotes are additive: all existing proposals and shared opinions s
   assert.equal((await request('votes','PUT',{participantId:who.id,proposalId:p.id,revision:p.revision,value:null})).status,200);
   assert.deepEqual((await request('state?include=flights')).data.votes,before.votes);
 });
+
+test('Cheaper flight quotes preserve every existing proposal and shared opinion',async()=>{
+  const db=await mf.getD1Database('DB');
+  const before=(await request('state?include=flights')).data;
+  await db.exec(await readFile(new URL('../migrations/0007_cheaper_flights.sql',import.meta.url),'utf8'));
+  const after=(await request('state?include=flights')).data;
+  for(const field of ['participants','votes','favorites','comments','suggestions'])assert.deepEqual(after[field],before[field]);
+  assert.deepEqual(after.proposals.filter(p=>before.proposals.some(old=>old.id===p.id)),before.proposals);
+  const fresh=after.proposals.filter(p=>p.id.startsWith('dic17b-'));
+  assert.equal(fresh.length,3);
+  for(const p of fresh){assert.equal(p.price*5,p.groupTotal);assert.ok(p.tripDays<=14);assert.match(p.departureDate,/^2027-04-(0[1-9]|1[0-5])$/);}
+  assert.equal(fresh.find(p=>p.id==='dic17b-rec-bue-despegar').groupTotal,1920);
+});
